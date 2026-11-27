@@ -79,9 +79,9 @@ the exact file and line of every finding, you can buy it per scan via [x402](htt
 0.25 USDC for every finding with locations, or 1 USDC for a full report with an explanation and fix per finding, PDF
 and SARIF. Only with your explicit approval, and you're charged only if the scan succeeds.
 
-- Website and docs: https://kestrova-api.onrender.com/developers
+- Website and docs: https://kestrova.dev/developers
 - MCP server for AI coding agents: https://kestrova-api.onrender.com/mcp
-- Example of a full report: https://kestrova-api.onrender.com/sample-report
+- Example of a full report: https://kestrova.dev/sample-report
 - Contact: kestrova.security@gmail.com
 
 ## License
